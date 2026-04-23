@@ -1,0 +1,4 @@
+NIM = 251130445
+Nama = Vanessa Chang
+Kelas = TI-A Sore
+No PC = 31
